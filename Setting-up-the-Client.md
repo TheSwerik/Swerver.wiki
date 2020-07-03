@@ -6,3 +6,7 @@
 * Call `Client.Instance.ConnectToServer();` to connect to the Server.
 * For Client sending, write methods that look like `ClientSend` `Welcome` and `UdpTest`.
 * For Client receiving, add methods to the Servers `PacketHandlers`. Method Examples are `ClientHandler`'s `WelcomeReceived` and `UdpTestReceived`.
+
+***
+
+Next up: [Changing Settings](Changing-Settings)
