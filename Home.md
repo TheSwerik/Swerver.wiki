@@ -5,6 +5,6 @@ This package is for quickstarting your C# Server. You will be able to start a TC
 You can use this Server for Games and anything else.
 
 # Contents
-* [Setting up the Server](/Setting-up-the-Server)
-* [Setting up the Client](/Setting-up-the-Client)
-* [Changing Settings](/Changing-Settings)
+* [Setting up the Server](Setting-up-the-Server)
+* [Setting up the Client](Setting-up-the-Client)
+* [Changing Settings](Changing-Settings)
