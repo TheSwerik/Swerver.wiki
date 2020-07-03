@@ -8,3 +8,7 @@ You can use this Server for Games and anything else.
 * [Setting up the Server](Setting-up-the-Server)
 * [Setting up the Client](Setting-up-the-Client)
 * [Changing Settings](Changing-Settings)
+
+***
+
+Next up: [Setting up the Server](Setting-up-the-Server)
