@@ -4,3 +4,7 @@
 * In your Main-Method Call `ServerStarter.Start(gameLogic);` with your inherited GameLogic class.
 * For Server sending, write methods that look like `ServerSend` `Welcome` and `UdpTest`.
 * For Server receiving, add methods to the Servers `PacketHandlers`. Method Examples are `ServerHandler`'s `WelcomeReceived` and `UdpTestReceived`.
+
+***
+
+Next up: [Setting up the Client](Setting-up-the-Client)
